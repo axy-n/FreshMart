@@ -11,3 +11,5 @@ elderberry | fruit | no | 12.00
 [vegetables]
 broccoli | vegetable | yes | 2.50
 carrot | vegetable | yes | 1.20
+eggplant | vegetable | yes | 3.50
+
