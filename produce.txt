@@ -13,3 +13,4 @@ broccoli | vegetable | yes | 2.50
 carrot | vegetable | yes | 1.20
 eggplant | vegetable | yes | 3.50
 garlic | vegetable | yes | 5.00
+cucumber | vegetable | yes | 1.00
