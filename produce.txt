@@ -7,6 +7,7 @@ banana | fruit | yes | 1.50
 cherry | fruit | no | 8.00
 durian | fruit | yes | 15.00
 elderberry | fruit | yes | 12.00
+orange | fruit | yes | 2.90
 
 [vegetables]
 broccoli | vegetable | yes | 2.50
@@ -14,3 +15,4 @@ carrot | vegetable | yes | 1.20
 eggplant | vegetable | yes | 3.50
 garlic | vegetable | yes | 5.00
 cucumber | vegetable | yes | 1.00
+
