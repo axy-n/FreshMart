@@ -15,4 +15,4 @@ carrot | vegetable | yes | 1.20
 eggplant | vegetable | yes | 3.50
 garlic | vegetable | yes | 5.00
 cucumber | vegetable | yes | 1.00
-onion | vegetable | yes | 3.00
+turnip | vegetable | yes | 4.00
